@@ -1,0 +1,32 @@
+{
+  "name": "qmg",
+  "version": "1.0.0",
+  "description": "Node.js wrapper for Quantum Memory Graph — #1 LongMemEval memory system. Thin bridge to the Python quantum-memory-graph package.",
+  "keywords": [
+    "memory",
+    "knowledge-graph",
+    "qaoa",
+    "ai",
+    "agent",
+    "llm",
+    "rag",
+    "longmemeval"
+  ],
+  "bin": {
+    "qmg": "./cli.js"
+  },
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "cli.js",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dustin-a11y/quantum-memory-graph.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
